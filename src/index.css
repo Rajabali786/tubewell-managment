@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 120 5% 97%;
+    --foreground: 200 15% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 15% 12%;
+
+    --primary: 152 56% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 10% 22%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 120 5% 93%;
+    --muted-foreground: 200 8% 46%;
+
+    --accent: 152 30% 92%;
+    --accent-foreground: 152 56% 22%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 10% 88%;
+    --input: 200 10% 88%;
+    --ring: 152 56% 28%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 152 30% 12%;
+    --sidebar-foreground: 152 10% 90%;
+    --sidebar-primary: 152 56% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 20% 18%;
+    --sidebar-accent-foreground: 152 10% 90%;
+    --sidebar-border: 152 15% 20%;
+    --sidebar-ring: 152 56% 45%;
+
+    --success: 152 56% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 210 70% 50%;
+    --info-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Safe area padding for notched phones */
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0);
+  }
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
+  /* Touch-friendly inputs */
+  input, select, textarea {
+    font-size: 16px !important; /* prevent iOS zoom */
+  }
+}
